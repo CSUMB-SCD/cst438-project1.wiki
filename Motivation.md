@@ -1,0 +1,1 @@
+Some college students find themselves shopping for ingredients without knowing what they can make with it. It is something they saw their family buy a lot of as kid and thought they could cook a meal with it without proper knowledge. With this students without any experience could possibly find an easy way to make recipes with some of their favorite ingredients.
