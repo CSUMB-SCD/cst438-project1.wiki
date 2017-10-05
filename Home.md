@@ -1,5 +1,3 @@
-
-***
 # Recipe/Ingredients Producer Using OCR
 
 # Team Members: 
