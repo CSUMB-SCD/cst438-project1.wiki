@@ -1,4 +1,4 @@
-![UML5](https://github.com/CSUMB-SCD/cst438-project1/blob/master/graph1.png)------------------------------------------------------------------------------------------------------------------
+![UML6](https://github.com/CSUMB-SCD/cst438-project1/blob/master/graph2.png)![UML5](https://github.com/CSUMB-SCD/cst438-project1/blob/master/graph1.png)------------------------------------------------------------------------------------------------------------------
 Carlos Huizar-Valenzuela  
 ![UML1](https://github.com/CSUMB-SCD/cst438-project1/blob/master/CST438UsercaseUML1-Page1.png)
 From the home menu, the user will be able to register an account if the do not already have one and login. From the homepage, users will be allowed to search for recipes, add ingredients, look at their personal recipes and have access to a chat system.
