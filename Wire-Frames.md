@@ -10,3 +10,6 @@ Daniel Jauregui
 Nicole Hipolito
 ***********************************************************************************************
 ![AddIngredients](https://github.com/CSUMB-SCD/cst438-project1/blob/master/Add.png)
+![Dash](https://github.com/CSUMB-SCD/cst438-project1/blob/master/Dash.png)
+Bianca Hernandez
+***********************************************************************************************
