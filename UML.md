@@ -1,3 +1,6 @@
+--------------------------------------------------------------------------------------------------------------
+Daniel Jauregui
+
 ![UML6](https://github.com/CSUMB-SCD/cst438-project1/blob/master/graph2.png)![UML5](https://github.com/CSUMB-SCD/cst438-project1/blob/master/graph1.png)
 ------------------------------------------------------------------------------------------------------------------
 Carlos Huizar-Valenzuela  
