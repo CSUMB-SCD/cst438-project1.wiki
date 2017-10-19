@@ -13,4 +13,7 @@ The user will be able to login and check out their personal recipes, in their th
 -----------------------------------------------------------------------------------------------------------------
 ![UML3](https://github.com/CSUMB-SCD/cst438-project1/blob/master/graphs.pdf)
 ![uml4](https://github.com/CSUMB-SCD/cst438-project1/blob/master/Activity%20Diagram-General%20Functionality.png)
-
+------------------------------------------------------------------------------------------------------------------
+Nicole Hipolito
+![Overall Class UML](https://github.com/CSUMB-SCD/cst438-project1/blob/master/overallClassUML.png)
+![Ingredient Class UML](https://github.com/CSUMB-SCD/cst438-project1/blob/master/ingredientClassUML.png)
