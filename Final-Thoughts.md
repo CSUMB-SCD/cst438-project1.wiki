@@ -1,1 +1,1 @@
-Overall this was a fun experience because of its unique flexibility in what tools the developers can use and 
+Overall this was a fun experience because of its unique flexibility in what tools the developers can use. We got most of what we planned out in the beginning of the project done. However, we started off wanting to use OCR but it did not go the way we wanted and with limited time and current API's being limited we scraped that idea.
