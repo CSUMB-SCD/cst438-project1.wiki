@@ -1,1 +1,1 @@
-![App Heirarchy](https://github.com/CSUMB-SCD/cst438-project1/blob/master/static/imgs/App-Heirarchy.png)
+![App Heirarchy](https://github.com/CSUMB-SCD/cst438-project1/blob/master/static/imgs/appHeirarchy.png)
