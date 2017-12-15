@@ -1,7 +1,7 @@
 --------------------------------------------------------------------------------------------------------------
 Daniel Jauregui
 
-![UML6](https://github.com/CSUMB-SCD/cst438-project1/blob/master/static/imgs/graph2.png)![UML5](https://github.com/CSUMB-SCD/cst438-project1/blob/master/graph1.png)
+![UML6](https://github.com/CSUMB-SCD/cst438-project1/blob/master/static/imgs/graph2.png)![UML5](https://github.com/CSUMB-SCD/cst438-project1/blob/master/static/imgs/graph1.png)
 ------------------------------------------------------------------------------------------------------------------
 Carlos Huizar-Valenzuela  
 ![UML1](https://github.com/CSUMB-SCD/cst438-project1/blob/master/static/imgs/CST438UsercaseUML1-Page1.png)
