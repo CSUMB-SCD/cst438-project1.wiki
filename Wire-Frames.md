@@ -13,6 +13,6 @@ Nicole Hipolito
 ![Dash](https://github.com/CSUMB-SCD/cst438-project1/blob/master/static/imgs/Dash.png)
 Bianca Hernandez
 ***********************************************************************************************
-![chat](https://github.com/CSUMB-SCD/cst438-project1/blob/master/static/imgs/ChatroomEx%20-%20Page%201%20(1).png)
-![logins](https://github.com/CSUMB-SCD/cst438-project1/blob/master/static/imgs/ChatroomEx%20-%20Page%202.png)
+![chat](https://github.com/CSUMB-SCD/cst438-project1/blob/master/static/imgs/ChatroomEx-Page1(1).png)
+![logins](https://github.com/CSUMB-SCD/cst438-project1/blob/master/static/imgs/ChatroomEx-Page2.png)
 Carlos Huizar
