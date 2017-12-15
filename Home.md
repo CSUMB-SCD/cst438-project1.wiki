@@ -14,3 +14,6 @@ Nicole Hipolito, Systems Engineer
 * Email: nhipolito@csumb.edu
 * Github: https://github.com/NicoleHipolito
 * Slack: @nhipolito
+
+CircleCI Testing link:
+https://circleci.com/gh/CSUMB-SCD/cst438-project1/tree/master
