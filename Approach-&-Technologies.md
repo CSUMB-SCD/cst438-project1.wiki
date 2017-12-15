@@ -7,4 +7,4 @@
 * Refer to requirements.txt
  
 ## System Overview
-![System Overview](https://github.com/CSUMB-SCD/cst438-project1/blob/master/SystemOverview.png)
+![System Overview](https://github.com/CSUMB-SCD/cst438-project1/blob/master/static/img/SystemOverview.png)
