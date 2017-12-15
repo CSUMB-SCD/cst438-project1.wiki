@@ -1,4 +1,4 @@
-### Platform: Heroku
+### Deployment: Heroku
 * Heroku will be used to deploy the running app
 ### Python | Flask | Bootstrap
 * Our whole project will be implemented in Python on Flask as it runs inside the AWS cloud. For the front-end side of things, we will be utilizing Bootstrap.
