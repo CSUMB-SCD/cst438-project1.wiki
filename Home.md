@@ -1,10 +1,4 @@
-# Recipe/Ingredients Producer Using OCR
-
-# Team Members: 
-Bianca Hernandez, Project Manager
-* Email: bihernandez@csumb.edu
-* Github: https://github.com/bianca-kris
-* Slack: @bihernandez
+# Recipe/Ingredients Producer
 
 Carlos Huizar, Chief Software Architect 
 * Email: choizarvalenzuela@csumb.edu
