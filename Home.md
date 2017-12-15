@@ -1,4 +1,4 @@
-# Recipe/Ingredients Producer
+# RECIPE FINDER <3
 
 Carlos Huizar, Chief Software Architect 
 * Email: choizarvalenzuela@csumb.edu
